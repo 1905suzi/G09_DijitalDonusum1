@@ -1,0 +1,10 @@
+wbgapi
+pandas
+numpy
+scikit-learn
+scipy
+plotly
+streamlit>=1.50.0
+matplotlib
+joblib
+shap
